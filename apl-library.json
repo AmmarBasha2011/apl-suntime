@@ -1,0 +1,20 @@
+{
+  "name": "suntime",
+  "package": "suntime",
+  "version": "1.0.0",
+  "title": "مكتبة suntime للغة APL",
+  "description": "مكتبة suntime للغة APL. كلمات عربية للغة APL تلف حزمة suntime.",
+  "entry": "suntime_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "suntime"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "suntime"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-suntime"
+}
