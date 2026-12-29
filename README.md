@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة suntime للغة APL
 
 مكتبة suntime للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `suntime`.
